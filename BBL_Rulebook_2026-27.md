@@ -33,3 +33,41 @@ Season data is intended for `BBL_Data_Book_2026-27.csv` (CSV, spreadsheet-compat
 
 ## Update log
 - 2026-12-11: Created season-specific data structure and data-quality rules. Opener venue verified as Chennai, India from Cricket Australia and Melbourne Renegades official announcement.
+
+## First 40 fixtures supplied by user — preliminary shortlist (11 Dec 2026)
+This is an early screening only, not final betting advice. It is based on the prior Rulebook team-card aggregates currently visible in `BBL_Rulebook.md` (recent-five-season win rates), not a full match-by-match recalculation of the XLSX/ZIP archives, and no 2026–27 match results have yet been observed. Re-evaluate after squads, XI, toss, pitch/weather and market odds.
+
+### Potential stronger-side fixtures (still not “pakki”)
+- Match 1 Renegades vs Scorchers — lean Perth Scorchers (neutral Chennai venue makes uncertainty higher).
+- Match 7 Scorchers vs Hurricanes — lean Perth.
+- Match 9 Sixers vs Renegades — lean Sydney Sixers.
+- Match 13 Scorchers vs Stars — lean Perth.
+- Match 17 Scorchers vs Thunder — lean Perth.
+- Match 22 Sixers vs Strikers — lean Sydney Sixers.
+- Match 24 Scorchers vs Heat — lean Perth.
+- Match 28 Heat vs Scorchers — lean Perth.
+- Match 30 Sixers vs Scorchers — balanced top-tier matchup; avoid declaring one-sided.
+- Match 34 Scorchers vs Renegades — lean Perth.
+- Match 36 Sixers vs Thunder — lean Sixers, confirm current squad form.
+- Match 37 Strikers vs Scorchers — lean Perth, Adelaide venue adjustment needed.
+- Match 39 Hurricanes vs Sixers — lean Sixers, but Hobart venue could tighten it.
+
+### Potential one-sided profiles (only if market/XI corroborates)
+- Perth Scorchers over teams with weaker prior Rulebook recent-five-season team-card rates: matches 7, 13, 17, 24, 28, 34, 37. Match 30 against Sixers is specifically NOT tagged one-sided.
+- Sydney Sixers against Renegades (9), Strikers (22), Thunder (36) may be a relative-strength edge, but not a “sure win”.
+- Fixture 1 Scorchers lean should be marked lower confidence because it is in Chennai, not an Australian BBL home venue.
+
+### High-variance / “jackpot-style” fixtures
+“Jackpot match” means a multi-match accumulator is difficult and variance is high; it does not mean a match reliably yields a jackpot. Provisional high-uncertainty fixtures from team-strength parity, unusual venue or rivalry/derby context:
+- Match 1 Renegades–Scorchers: unusual Chennai neutral venue; avoid assuming historical Australian ground advantage.
+- Match 3 Thunder–Strikers; Match 4 Hurricanes–Heat; Match 5 Stars–Strikers; Match 6 Thunder–Sixers; Match 8 Stars–Heat.
+- Match 10 Strikers–Thunder; Match 15 Heat–Strikers; Match 16 Hurricanes–Stars; Match 18 Strikers–Stars.
+- Match 20 Heat–Hurricanes; Match 21 Thunder–Scorchers (Scorchers edge but Thunder can be competitive); Match 23 Stars–Renegades Melbourne derby.
+- Match 25 Hurricanes–Thunder; Match 27 Stars–Sixers; Match 29 Hurricanes–Strikers; Match 32 Thunder–Stars.
+- Match 35 Stars–Hurricanes; Match 38 Renegades–Stars Melbourne derby; Match 40 Heat–Thunder.
+
+### Jackpot payout calculation policy
+Do not invent “kitne paisay ka jackpot” without bookmaker odds, number of selections, stake, and payout rules. For a simple accumulator: gross return = stake × product of decimal odds (before deductions/void rules); net profit = gross return − stake. Actual jackpot/bonus is operator-specific and can have caps, tax, boost conditions, minimum odds, and settlement rules. High combined odds mean low probability; don't call it guaranteed or recommend chasing losses. If user supplies odds and stake, calculate arithmetic return and clearly label it theoretical.
+
+### Schedule status and data retention
+The CSV now has the 40 fixtures supplied by the user as scheduled rows; scorecard fields are intentionally blank until verified completed results. This seasonal CSV supplements—not replaces—the existing historical `BBL_Data_Book.xlsx`, archive ZIP, and prior-year `BBL_Rulebook.md`. Keep historical source data intact and use it as the prior baseline.
