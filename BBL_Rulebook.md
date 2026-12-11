@@ -137,3 +137,32 @@ Un chases mein jo powerplay (over 6) tak rate se aage the, overs 6-15 ke beech k
 - Checkpoints sirf 6/10/15 overs — death-overs volatility poori tarah capture nahi hoti.
 - Pitch, weather, specific bowler-type conditions dataset mein nahi hain.
 - Jo paisa lagao wo wahi jo haarne par bhi theek ho. Koi bhi model 100% nahi.
+
+---
+
+# BBL Match Preview Case Study — Melbourne Renegades vs Perth Scorchers (12 Dec 2026)
+
+## Pre-match assessment (prediction, not certainty)
+- Lean: Perth Scorchers to win; reassess after toss and confirmed XIs.
+- Historical Rulebook team card (recent five seasons): Scorchers chase win rate 76% (n=29), defend win rate 66% (n=35), average first-innings score 176. Renegades chase win rate 47% (n=30), defend win rate 19% (n=26), average first-innings score 152.
+- 2025-26 league form reported in previews: Renegades finished 7th (3 wins from 10); Scorchers finished 1st (7 wins from 10) and were defending champions.
+- 2025-26 head-to-head meetings: Renegades won one (by 4 wickets, Jan 7 2026); Scorchers won one (by 50 runs, Jan 15 2026). This is mixed evidence; don't use it as a decisive signal.
+- Longer head-to-head source reports Scorchers 17 wins from 24 T20 meetings (verify source/data definition before assigning strong weight).
+- Venue: MA Chidambaram Stadium, Chennai. This is an unusual overseas BBL fixture and the BBL historical dataset's Australia-based ground cards do not directly represent Chepauk. Use Chepauk T20/IPL/T20I data separately, not BBL venue figures as if same ground.
+- Venue datasets vary by format and sample: one recent T20 venue summary reports batting-first average ~164 vs chasing ~149 (batting-first edge); another post-2022 T20 record reports chasing 19/31 (61%). These are not necessarily like-for-like samples. Treat toss/venue advantage as uncertain until the dataset's match list is validated.
+- Squad news surfaced before match: Jonny Bairstow was reported available for Renegades; Mustafizur Rahman reported unavailable due to ILT20 commitments. Confirm official XI at toss; availability can change.
+- Preliminary match winner call: Perth Scorchers. Confidence is moderate, not 85%+; don't label a high-confidence pick absent toss, XIs, current conditions and market odds.
+
+## Small-signal checklist for this fixture
+1. Confirm toss and whether teams bat or bowl first; evaluate Chepauk conditions with verified ground-specific record.
+2. Confirm official XI, especially Renegades top-order and Scorchers pace/spin balance; check late withdrawals.
+3. Weight Scorchers recent five-season chase/defend rates more than a small two-game recent H2H.
+4. Renegades' low recent defending percentage (19%, n=26) is a risk if they bat first and defend; this is historical cohort data, not a guaranteed outcome.
+5. If first-innings score is 160–180, BBL historical chase rate in rulebook is 46% all-time (n=193), and 54% in last five seasons (n=63); treat as close to balanced and adjust for Chepauk, team strength and wickets.
+6. At 180–200, rulebook chase rate falls to 23% all-time (n=102), 32% recent five seasons (n=34); defending becomes more favorable but sample and venue matter.
+7. In live chase checkpoints, use the rulebook's 6/10/15-over grids only when required run rate and wickets-down cell has adequate sample size; avoid cells marked “-” and small n.
+8. Powerplay pace, middle-over wicket clusters (especially 3+ wickets lost from overs 6–15), and death-over volatility must be considered. Rulebook checkpoints do not fully model overs 16–20.
+9. Do not claim a certain winner or 85% probability from historical team cards alone. Keep prediction provisional until toss/XI and live conditions are known.
+10. Do not invent sample data or fallback values. Record the exact source, sample size, period and format when adding a new statistic.
+
+---
